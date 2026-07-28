@@ -1,0 +1,41 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#f4f4f4;
+}
+
+header{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+section{
+    background:white;
+    margin:20px;
+    padding:20px;
+    border-radius:10px;
+}
+
+.project{
+    background:#f8f8f8;
+    margin-top:10px;
+    padding:10px;
+    border-radius:5px;
+}
+
+ul{
+    margin-left:20px;
+}
+
+@media(max-width:768px){
+    section{
+        margin:10px;
+    }
+}
